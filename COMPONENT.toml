@@ -3,3 +3,9 @@ name = "SigmaOS-genoffice-html"
 version = "0.1.0"
 category = "productivity"
 description = "SigmaOS GenOffice — HTML authoring component"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-office"
+date = "2026-12-04"
+note = "Template scaffold merged into SigmaOS-office per CONSOLIDATION.toml; repo archived (reversible via unarchive)."
