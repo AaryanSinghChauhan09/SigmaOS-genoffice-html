@@ -1,6 +1,6 @@
 ---
 name: sigmaos-genoffice-html-maintenance
-description: Maintain SigmaOS-genoffice-html (system): SigmaOS GenOffice — HTML authoring component
+description: "Maintain SigmaOS-genoffice-html (system): SigmaOS GenOffice — HTML authoring component"
 ---
 
 # SigmaOS-genoffice-html Maintenance & Parity Skill
