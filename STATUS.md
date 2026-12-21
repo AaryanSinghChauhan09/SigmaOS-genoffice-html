@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS GenOffice — HTML authoring component
+- **Description:** GenOffice HTML authoring library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-genoffice-html` · Version `0.1.0` · Kind `office` · Category `productivity`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
