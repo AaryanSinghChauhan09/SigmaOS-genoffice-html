@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-office`
+
+Template scaffold merged into SigmaOS-office per CONSOLIDATION.toml; repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
