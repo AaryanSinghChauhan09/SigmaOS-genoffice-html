@@ -3,7 +3,7 @@ name = "sigmaos_genoffice_html"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS GenOffice — HTML authoring component"
+description = "GenOffice HTML authoring library"
 
 [[bin]]
 name = "genoffice-html"
