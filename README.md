@@ -1,6 +1,6 @@
 # SigmaOS-genoffice-html
 
-- **Description:** SigmaOS GenOffice — HTML authoring component
+- **Description:** GenOffice HTML authoring library
 - **Language:** Rust · **Maturity:** implemented
 - **Implementation:** Rust crate — 2 source file(s), ~387 non-empty LOC
 - **Tests:** none detected
