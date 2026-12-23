@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-genoffice-html"
 version = "0.1.0"
-category = "productivity"
+category = "Office"
 description = "GenOffice HTML authoring library"
 language = "rust"
 license = "GPL-3.0-or-later"
